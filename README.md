@@ -1,5 +1,117 @@
-# Vue 3 + Vite
+# 七年级历史学习助手
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+一个帮助七年级学生学习历史课程的 Web 应用，基于部编版2024七年级上册历史教材。
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+## 在线访问
+
+**https://history-app-sigma.vercel.app**
+
+## 功能特性
+
+### 知识点学习
+- 按单元、课程分类展示知识点
+- 支持标记已学习、收藏重点内容
+- 每个知识点配有速记要点
+
+### 课程测试
+- 每课 16 道选择题
+- 随机打乱题目顺序
+- 即时反馈答题结果
+- 显示正确答案和详细解析
+- 错题自动加入复习队列
+
+### 错题复习
+- 自动收集测试中的错题
+- 支持按日期筛选
+- 复习测试模式（选择题形式）
+- 答对后可移除错题
+
+### 学习统计
+- 已学知识点数量
+- 测试成绩记录
+- 连续学习天数
+- 错题总数统计
+
+## 技术栈
+
+- **前端框架**: Vue 3 + Vite
+- **UI 组件**: Vant 4
+- **状态管理**: Pinia
+- **路由**: Vue Router 4
+- **样式**: Tailwind CSS
+
+## 本地开发
+
+```bash
+# 安装依赖
+npm install
+
+# 启动开发服务器
+npm run dev
+
+# 构建生产版本
+npm run build
+
+# 预览生产版本
+npm run preview
+```
+
+## 项目结构
+
+```
+history-app/
+├── public/
+│   └── data/
+│       └── textbook.json    # 教材数据（知识点+题库）
+├── src/
+│   ├── views/
+│   │   ├── HomeView.vue     # 首页
+│   │   ├── LearnView.vue    # 学习页面
+│   │   ├── QuizView.vue     # 测试页面
+│   │   ├── ReviewView.vue   # 错题复习页面
+│   │   ├── StatsView.vue    # 统计页面
+│   │   └── FavoritesView.vue # 收藏页面
+│   ├── stores/
+│   │   ├── app.js           # 应用状态（教材数据）
+│   │   └── progress.js      # 学习进度（本地存储）
+│   ├── router/
+│   │   └── index.js         # 路由配置
+│   ├── App.vue
+│   └── main.js
+├── package.json
+├── vite.config.js
+└── vercel.json
+```
+
+## 数据说明
+
+题库包含 20 课共 320 道选择题，覆盖七年级上册全部历史课程：
+
+1. 远古时期的人类活动
+2. 原始农业与史前社会
+3. 中华文明的起源与形成
+4. 夏商西周王朝的更替
+5. 动荡变化中的春秋时期
+6. 战国时期的社会变革
+7. 百家争鸣
+8. 秦统一中国
+9. 秦统一中央集权国家的建立
+10. 秦末农民大起义
+11. 西汉建立和文景之治
+12. 大一统王朝的巩固
+13. 东汉的兴衰
+14. 丝绸之路的开通与经营西域
+15. 秦汉时期的科技与文化
+16. 三国鼎立
+17. 西晋的短暂统一和北方各族的内迁
+18. 东晋南朝政治和江南地区开发
+19. 北魏政治和北方民族大交融
+20. 三国两晋南北朝时期的科技与文化
+
+## 部署
+
+项目已部署在 Vercel，连接 GitHub 仓库自动部署。
+
+## 许可
+
+MIT
