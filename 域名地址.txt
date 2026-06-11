@@ -1,0 +1,3 @@
+部署成功！ 🎉
+- 生产地址: https://history-app-sigma.vercel.app
+- 项目管理: https://vercel.com/feifeipeipei-1235s-projects/history-app/settings
